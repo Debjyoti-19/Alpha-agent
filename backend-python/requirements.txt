@@ -1,0 +1,11 @@
+fastapi==0.111.0
+uvicorn==0.29.0
+groq
+redis
+motor
+pydantic==2.7.1
+python-dotenv
+httpx
+solders==0.21.0
+base58
+websockets

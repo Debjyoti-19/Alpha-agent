@@ -1,0 +1,35 @@
+[
+  {
+    "timestamp": "2026-04-14T23:40:39.472596",
+    "reason": "Leverage 50x exceeds the OWS hard cap of 20x.",
+    "strategy": {
+      "symbol": "SOL",
+      "action": "LONG",
+      "leverage": 50,
+      "size_native": 0.1,
+      "order_type": "market"
+    }
+  },
+  {
+    "timestamp": "2026-04-14T23:41:12.081077",
+    "reason": "Leverage 50x exceeds the OWS hard cap of 20x.",
+    "strategy": {
+      "symbol": "SOL",
+      "action": "LONG",
+      "leverage": 50,
+      "size_native": 0.1,
+      "order_type": "market"
+    }
+  },
+  {
+    "timestamp": "2026-04-14T23:41:12.081077",
+    "reason": "Asset 'DOGE' is not in the approved whitelist.",
+    "strategy": {
+      "symbol": "DOGE",
+      "action": "LONG",
+      "leverage": 5,
+      "size_native": 100,
+      "order_type": "market"
+    }
+  }
+]
